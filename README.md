@@ -1,4 +1,4 @@
-# La Oyente
+# No Respires
 
 Juego de terror y escape en primera persona para el navegador. Funciona en celular, computadora y con mando.
 
